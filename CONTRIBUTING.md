@@ -1,6 +1,6 @@
 # Contributing a Plugin
 
-1. Scaffold and build your plugin with `@rastrata/plugin-sdk`:
+1. Scaffold and build your plugin with `@gantstreet/rastrata-plugin-sdk`:
    ```sh
    rastrata plugin init my-connector --kind bank   # or --kind ledger / --kind file
    rastrata plugin test ./plugin-my-connector

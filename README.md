@@ -1,6 +1,6 @@
 # Rastrata Plugins Registry
 
-Public, auditable directory of ingestion plugins for [Rastrata](https://github.com/Gant-Street/rastrata) built with `@rastrata/plugin-sdk` (MIT).
+Public, auditable directory of ingestion plugins for [Rastrata](https://github.com/Gant-Street/rastrata) built with `@gantstreet/rastrata-plugin-sdk` (MIT).
 
 ## Install a plugin
 
