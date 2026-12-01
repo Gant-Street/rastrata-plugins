@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T00:00:00Z",
+  "updatedAt": "2026-11-30T00:00:00Z",
   "plugins": [
     {
       "id": "stripe",
@@ -15,7 +15,9 @@
         "version": "1.0.0",
         "name": "Stripe",
         "description": "Imports Stripe payouts as balanced multi-leg entries (sales, tax, refunds, disputes, fees) with automatic bank-deposit clearing.",
-        "domains": ["api.stripe.com"],
+        "domains": [
+          "api.stripe.com"
+        ],
         "authKind": "api_key",
         "authLabel": "Stripe restricted read-only key",
         "authEnvVar": "RASTRATA_PLUGIN_STRIPE_KEY",
@@ -74,6 +76,28 @@
           "role": "payouts.in-transit",
           "windowDays": 7
         }
+      }
+    },
+    {
+      "id": "ramp",
+      "version": "1.1.0",
+      "name": "Ramp",
+      "description": "Imports cleared and pending Ramp corporate card transactions, cardholder memos, and OCR receipts through Ramp's official Developer API.",
+      "tier": "official",
+      "repository": "https://github.com/Gant-Street/rastrata",
+      "path": "packages/plugin-ramp",
+      "manifest": {
+        "id": "ramp",
+        "version": "1.1.0",
+        "name": "Ramp",
+        "description": "Imports cleared and pending Ramp corporate card transactions, cardholder memos, and OCR receipts through Ramp's official Developer API.",
+        "domains": [
+          "api.ramp.com"
+        ],
+        "authKind": "api_key",
+        "authLabel": "Ramp API credentials (client_id:client_secret or OAuth access token)",
+        "authEnvVar": "RASTRATA_PLUGIN_RAMP_KEY",
+        "roles": []
       }
     }
   ]
